@@ -1,6 +1,13 @@
 # Release Notes for 26.x
 
-## [Unreleased](https://github.com/valkyrjaio/art/compare/v26.0.30...26.x)
+## [Unreleased](https://github.com/valkyrjaio/art/compare/v26.0.31...26.x)
+
+## [v26.0.31](https://github.com/valkyrjaio/art/compare/v26.0.30...v26.0.31) - 2026-12-18
+
+* [Workflow] ci: Update .github workflow refs to v26.28.1 by [@valkyrja-volundr](https://github.com/valkyrja-volundr)[bot] in https://github.com/valkyrjaio/art/pull/95
+* [Workflow] ci: Run the cherry-pick when a pull request merges by [@MelechMizrachi](https://github.com/MelechMizrachi) in https://github.com/valkyrjaio/art/pull/90
+* [Workflow] ci: Update .github workflow refs to v26.28.2 by [@valkyrja-volundr](https://github.com/valkyrja-volundr)[bot] in https://github.com/valkyrjaio/art/pull/96
+* [Workflow] ci: Update .github workflow refs to v26.28.3 by [@valkyrja-volundr](https://github.com/valkyrja-volundr)[bot] in https://github.com/valkyrjaio/art/pull/97
 
 ## [v26.0.30](https://github.com/valkyrjaio/art/compare/v26.0.29...v26.0.30) - 2026-12-16
 
