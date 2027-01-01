@@ -1,6 +1,10 @@
 # Release Notes for 26.x
 
-## [Unreleased](https://github.com/valkyrjaio/art/compare/v26.0.33...26.x)
+## [Unreleased](https://github.com/valkyrjaio/art/compare/v26.0.34...26.x)
+
+## [v26.0.34](https://github.com/valkyrjaio/art/compare/v26.0.33...v26.0.34) - 2027-01-01
+
+* [Workflow] ci: Update .github workflow refs to v26.31.0 by [@valkyrja-volundr](https://github.com/valkyrja-volundr)[bot] in https://github.com/valkyrjaio/art/pull/103
 
 ## [v26.0.33](https://github.com/valkyrjaio/art/compare/v26.0.32...v26.0.33) - 2026-12-20
 
